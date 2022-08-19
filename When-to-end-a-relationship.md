@@ -32,7 +32,7 @@ A specialist can assist you with exploring your serious feelings and pursue the 
 
 Advising is Available in Cary, Illinois
 
-On the off chance that you are presently striving in a relationship and would like some assistance exploring it, kindly contact me at 847 275 8236. I would gladly talk about how I might have the option to help.
+On the off chance that you are presently striving in a relationship and would like some assistance exploring it, kindly contact me. I would gladly talk about how I might have the option to help.
 
 Assets:
 [Ask a question and get an answer to your question](https://tinyurl.com/46a6kvzh)
